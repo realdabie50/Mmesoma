@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mmesoma Favour | Personal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tight text-blue-600">Mmesoma.Favour</span>
+            <div class="space-x-6 hidden md:block text-sm font-medium">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#contact" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Get In Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="about" class="max-w-5xl mx-auto px-6 py-20 md:py-32 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+                Turning Frustrated Users into <span class="text-blue-600">Brand Advocates.</span>
+            </h1>
+            <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                Hi, I'm Mmesoma Favour. I specialize in Customer support, focusing on reducing churn and building meaningful relationships through empathy and efficiency.
+            </p>
+            <div class="flex gap-4">
+                <a href="#contact" class="bg-slate-900 text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg transition">View My Work</a>
+                <div class="flex items-center gap-2 text-slate-500 italic text-sm">
+                    <span>98% CSAT Avg.</span>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:block relative">
+            <div class="w-full h-80 bg-blue-100 rounded-3xl flex items-center justify-center">
+                <span class="text-blue-400 text-6xl">👋</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="skills" class="bg-white py-20">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Toolkit & Expertise</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50">
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">Core Skills</h3>
+                    <ul class="space-y-2 text-slate-600">
+                        <li>• SLA Management</li>
+                        <li>• Documentation/KB Writing</li>
+                        <li>• Conflict Resolution</li>
+                    </ul>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50">
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">Software</h3>
+                    <ul class="space-y-2 text-slate-600">
+                        <li>• Zendesk / Intercom</li>
+                        <li>• JIRA & Confluence</li>
+                        <li>• Slack & CRM Tools</li>
+                    </ul>
+                </div>
+
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50">
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">Impact</h3>
+                    <ul class="space-y-2 text-slate-600">
+                        <li>• 15% Reduction in First-Response Time</li>
+                        <li>• 50+ Help Articles Written</li>
+                        <li>• Managed 200+ Weekly Tickets</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <!-- Start of realestate-61778 Zendesk Widget script -->
+        <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=97841d31-84d6-408f-9ea2-6fa850bca1a4"> </script>
+        <!-- End of realestate-61778 Zendesk Widget script -->
+    </section>
+
+    <footer class="py-10 text-center text-slate-400 text-sm">
+        <p>&copy; <span id="currentYear"></span>
+ Mmesoma N.</p>
+    </footer>
+
+    <script>
+        // Wait for the DOM to load for reliability
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const yearSpan = document.getElementById('currentYear');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+
+
+</body>
+</html>
